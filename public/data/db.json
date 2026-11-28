@@ -3183,6 +3183,35 @@
             "sort_order": 13
         },
         {
+            "id": 218,
+            "slug": "rice-with-fried-duck-egg-and-proma-fish",
+            "category_id": 7,
+            "name_en": "Rice with Fried Duck Egg and Proma Fish",
+            "name_km": "បាយពងទាចៀនត្រីប្រម៉ា",
+            "description_en": "",
+            "description_km": "",
+            "image": "/images/menu-items/snaca-proma-duck-egg.webp",
+            "ingredients_en": [],
+            "ingredients_km": [],
+            "sizes": [
+                {
+                    "name": "Regular",
+                    "price_usd": 3.5,
+                    "price_khr": 14400
+                }
+            ],
+            "temperature": [],
+            "sugar_levels": [],
+            "ice_levels": [],
+            "extras": [],
+            "options": [],
+            "available": true,
+            "best_seller": false,
+            "recommended": false,
+            "featured": false,
+            "sort_order": 13
+        },
+        {
             "id": 209,
             "slug": "beef-fried-rice",
             "category_id": 8,
